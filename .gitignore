@@ -36,3 +36,6 @@ logs
 #VSC
 .history
 .wrangler
+
+# Generated node stubs (see `modules/node-stubs.ts`), handwritten docs are numbered
+content/*/2.nodes/2.builtin/[!0-9]*.md
