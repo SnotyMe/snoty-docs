@@ -10,7 +10,12 @@ export default defineAppConfig({
             slots: {
                 root: "p-6 border border-primary/30 hover:border-primary"
             }
-        }
+        },
+        prose: {
+            fieldGroup: {
+                base: '*:not-last:pb-0', // removes unexplainable padding
+            },
+        },
     },
     header: {
         logo: {
