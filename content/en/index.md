@@ -41,6 +41,7 @@ Organized in Flows and Nodes, users can utilize the components provided to autom
 ---
 ui:
   features: lg:grid-cols-2
+  container: pt-0!
 features:
 - title: Getting Started
   description: Find out what you can do with Snoty
