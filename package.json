@@ -6,9 +6,9 @@
     "build:pages": "nuxt build --preset github_pages"
   },
   "dependencies": {
-    "@nuxt/content": "^3.16.0",
+    "@nuxt/content": "^3.17.0",
     "better-sqlite3": "^12.11.1",
-    "docus": " ^5.13.0",
+    "docus": " ^5.15.1",
     "nuxt": "^4.7.0"
   }
 }
