@@ -1,0 +1,116 @@
+{
+  "type": "notification_trigger",
+  "metadata": {
+    "displayName": "Notification Trigger",
+    "icon": {
+      "name": "lucide-bell",
+      "color": null
+    },
+    "type": "notification_trigger",
+    "stereotype": "TRIGGER",
+    "settings": [
+      {
+        "name": "global",
+        "type": "Boolean",
+        "defaultValue": "false",
+        "displayName": "Global",
+        "description": "Receive Notifications from all Flows, not just this one",
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "onlyNew",
+        "type": "Boolean",
+        "defaultValue": "true",
+        "displayName": "Only New",
+        "description": "Only trigger if the Notification is new",
+        "hidden": true,
+        "censored": false,
+        "details": null
+      }
+    ],
+    "input": null,
+    "output": [
+      {
+        "name": "id",
+        "defaultValue": null,
+        "displayName": "Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "type": "Plaintext",
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "attributes",
+        "type": "Map",
+        "defaultValue": null,
+        "displayName": "Attributes",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Map",
+          "keyDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          },
+          "valueDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          }
+        }
+      },
+      {
+        "name": "title",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Title",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "description",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Description",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "count",
+        "type": "Int",
+        "defaultValue": null,
+        "displayName": "Count",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      }
+    ]
+  }
+}
