@@ -6,6 +6,10 @@ export default defineContentConfig({
             type: 'page',
             source: 'glossary/**',
         }),
+        snippets: defineCollection({
+            type: 'page',
+            source: 'snippets/**',
+        }),
         nodes: defineCollection({
             type: 'data',
             source: 'nodes/**.json',
