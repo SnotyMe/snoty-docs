@@ -1,3 +1,5 @@
+import { userEnvironmentVariables } from "../shared/userEnvironment"
+
 export default defineAppConfig({
     ui: {
         colors: {
@@ -20,24 +22,6 @@ export default defineAppConfig({
     navigation: {
         sub: 'header',
     },
-    // variables of the reader's setup, see `useUserEnvironment`
-    // they are offered in a panel on pages using them
-    userEnvironment: {
-        'frontend-url': {
-            label: 'Frontend URL',
-            description: 'Where your users open Snoty in the browser.',
-            icon: 'i-lucide-globe',
-            placeholder: 'https://snoty.example.com',
-            type: 'url',
-        },
-        'authentik-url': {
-            label: 'Authentik URL',
-            description: 'Base URL of your Authentik instance.',
-            icon: 'i-lucide-shield-check',
-            placeholder: 'https://auth.example.com',
-            type: 'url',
-            // only relevant for Authentik users, who set it via the input in the Authentik snippet
-            panel: 'when-set',
-        },
-    },
+    // see shared/userEnvironment.ts
+    userEnvironment: userEnvironmentVariables,
 })

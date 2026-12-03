@@ -1,21 +1,7 @@
 import { useLocalStorage } from '@vueuse/core'
+import type { UserEnvironmentDefinition } from "#shared/userEnvironment.ts";
 
 export const USER_ENVIRONMENT_STORAGE_KEY = 'snoty-docs:user-environment'
-
-export interface UserEnvironmentDefinition {
-    label?: string
-    description?: string
-    icon?: string
-    placeholder?: string
-    /**
-     * When to offer the variable in the "Your environment" panel (only on pages using it):
-     * - `always` (default)
-     * - `when-set`: only once the user entered a value, e.g. via an inline `UserEnvironmentInput`.
-     * Use it for variables only some readers need, like the URL of a specific identity provider.
-     */
-    panel?: 'always' | 'when-set'
-    type?: 'url'
-}
 
 /**
  * Variables describing the reader's own setup (e.g. their frontend URL), used to personalize the docs.

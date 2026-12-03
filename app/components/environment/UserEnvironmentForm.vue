@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import type { UserEnvironmentDefinition } from "#shared/userEnvironment.ts";
+
 defineProps<{
   variables: UserEnvironmentDefinition[]
 }>()
