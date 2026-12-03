@@ -2,6 +2,10 @@
 import DocusAsideRight from "docus/app/components/docs/DocsAsideRight.vue"
 import type { DocsCollectionItem } from "@nuxt/content"
 import type { ContentTocLink } from "@nuxt/ui"
+import UserEnvironmentPanel from "~/components/environment/UserEnvironmentPanel.vue";
+
+// the panel makes this a fragment, so forward the layout classes to the actual aside
+defineOptions({ inheritAttrs: false })
 
 const props = defineProps<{
   page?: DocsCollectionItem | null
@@ -29,5 +33,8 @@ const computedPage = computed(() => {
 </script>
 
 <template>
-  <DocusAsideRight :page="computedPage"/>
+  <DocusAsideRight v-bind="$attrs" :page="computedPage"/>
+  <ClientOnly>
+    <UserEnvironmentPanel/>
+  </ClientOnly>
 </template>

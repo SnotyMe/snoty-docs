@@ -55,3 +55,9 @@
         margin-top: 3em;
     }
 }
+
+/* value taken from the user environment, see `useUserEnvironment` */
+.user-environment-value--set {
+    text-decoration: underline dotted var(--ui-primary);
+    text-underline-offset: 3px;
+}

@@ -38,6 +38,13 @@ export default defineNuxtConfig({
         },
     },
 
+    mdc: {
+        components: {
+            // copies code blocks with user environment values filled in, see UserEnvironmentPre.vue
+            map: { pre: 'UserEnvironmentPre' },
+        },
+    },
+
     content: {
         build: {
             markdown: {

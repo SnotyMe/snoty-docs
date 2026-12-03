@@ -1,10 +1,13 @@
+Enter the URL of your Authentik instance to fill it in below:
+:user-environment-input{name="authentik-url"}
+
 ::steps{level="4"}
   #### Create an Application
 
   - Go to **Applications** → **Applications** and click **New Application**.
   - Give it an **Application Name** and **Slug** (like `Snoty` and `snoty`)
   - (optional) Open **UI Settings** and specify branding:
-    - **Launch URL**: set to your Snoty URL
+    - **Launch URL**: set to your Snoty URL (:user-environment-value{name="frontend-url" code})
     - **Icon**: set `https://snoty.me/logo.png`
   - Click **Next** and select the **OAuth2/OpenID Provider**"
   - Click **Next** again and proceed to ***Step 2***
