@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "smtp",
-    "position": "END",
+    "stereotype": "END",
     "settings": [
       {
         "name": "host",
@@ -27,7 +27,7 @@
       {
         "name": "port",
         "type": "Int",
-        "defaultValue": null,
+        "defaultValue": "587",
         "displayName": "Port",
         "description": null,
         "hidden": false,
@@ -152,7 +152,6 @@
         }
       }
     ],
-    "receiveEmptyInput": false,
     "output": null
   }
 }

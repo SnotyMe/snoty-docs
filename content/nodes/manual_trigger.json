@@ -1,0 +1,15 @@
+{
+  "type": "manual_trigger",
+  "metadata": {
+    "displayName": "Manual Trigger",
+    "icon": {
+      "name": "lucide-play",
+      "color": null
+    },
+    "type": "manual_trigger",
+    "stereotype": "TRIGGER",
+    "settings": [],
+    "input": null,
+    "output": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "cron_schedule_trigger",
+  "metadata": {
+    "displayName": "CRON Schedule Trigger",
+    "icon": {
+      "name": "lucide-calendar-clock",
+      "color": null
+    },
+    "type": "cron_schedule_trigger",
+    "stereotype": "TRIGGER",
+    "settings": [
+      {
+        "name": "expression",
+        "type": "Plaintext",
+        "defaultValue": "0 9 * * *",
+        "displayName": "Expression",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": "cron"
+        }
+      }
+    ],
+    "input": null,
+    "output": []
+  }
+}

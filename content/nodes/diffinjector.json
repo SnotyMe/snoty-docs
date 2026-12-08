@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "diffinjector",
-    "position": "MIDDLE",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "excludeFields",
@@ -69,7 +69,6 @@
       }
     ],
     "input": [],
-    "receiveEmptyInput": true,
     "output": []
   }
 }

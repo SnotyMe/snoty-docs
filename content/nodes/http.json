@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "http",
-    "position": "START",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "serializeOutputAs",
@@ -43,7 +43,7 @@
           "type": "Collection",
           "elementDetails": {
             "type": "Object",
-            "className": "me.snoty.integration.builtin.http.HttpNodeInput",
+            "className": "me.snoty.node.http.HttpNodeInput",
             "schema": [
               {
                 "name": "url",
@@ -302,7 +302,6 @@
         "details": null
       }
     ],
-    "receiveEmptyInput": false,
     "output": [
       {
         "name": "url",

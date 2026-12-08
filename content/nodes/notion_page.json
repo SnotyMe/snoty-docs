@@ -1,0 +1,125 @@
+{
+  "type": "notion_page",
+  "metadata": {
+    "displayName": "Notion Page",
+    "icon": {
+      "name": "logos-notion-icon",
+      "color": null
+    },
+    "type": "notion_page",
+    "stereotype": "END",
+    "settings": [
+      {
+        "name": "parent",
+        "type": "Object",
+        "defaultValue": null,
+        "displayName": "Parent",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Object",
+          "className": "me.snoty.node.notion.model.NotionParent",
+          "schema": [
+            {
+              "name": "databaseId",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Database Id",
+              "description": null,
+              "hidden": false,
+              "censored": false,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            },
+            {
+              "name": "pageId",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Page Id",
+              "description": null,
+              "hidden": false,
+              "censored": false,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "archiveOnDeletion",
+        "type": "Boolean",
+        "defaultValue": "true",
+        "displayName": "Archive On Deletion",
+        "description": "Whether to archive pages when deletions are detected.",
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "token",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Token",
+        "description": null,
+        "hidden": true,
+        "censored": true,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      }
+    ],
+    "input": [
+      {
+        "name": "id",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "properties",
+        "type": "Map",
+        "defaultValue": null,
+        "displayName": "Properties",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Map",
+          "keyDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          },
+          "valueDetails": {
+            "type": "Object",
+            "className": "me.snoty.node.notion.page.NotionPageProperties",
+            "schema": []
+          }
+        }
+      }
+    ],
+    "output": null
+  }
+}

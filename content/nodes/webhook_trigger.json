@@ -1,0 +1,68 @@
+{
+  "type": "webhook_trigger",
+  "metadata": {
+    "displayName": "Webhook Trigger",
+    "icon": {
+      "name": "lucide-webhook",
+      "color": null
+    },
+    "type": "webhook_trigger",
+    "stereotype": "TRIGGER",
+    "settings": [
+      {
+        "name": "secret",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Secret",
+        "description": "Optional Secret to verify the webhook request",
+        "hidden": false,
+        "censored": true,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "serializeAs",
+        "type": "Enum",
+        "defaultValue": null,
+        "displayName": "Serialize As",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Enum",
+          "values": [
+            {
+              "value": "TEXT",
+              "displayName": "Text"
+            },
+            {
+              "value": "JSON",
+              "displayName": "Json"
+            }
+          ]
+        }
+      }
+    ],
+    "input": null,
+    "output": [
+      {
+        "name": "payload",
+        "type": "Object",
+        "defaultValue": null,
+        "displayName": "Payload",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Object",
+          "className": "me.snoty.backend.schema.EmptySchema",
+          "schema": []
+        }
+      }
+    ]
+  }
+}
