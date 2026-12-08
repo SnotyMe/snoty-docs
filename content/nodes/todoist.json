@@ -1,0 +1,180 @@
+{
+  "type": "todoist",
+  "metadata": {
+    "displayName": "Todoist",
+    "icon": {
+      "name": "logos-todoist-icon",
+      "color": null
+    },
+    "type": "todoist",
+    "stereotype": "END",
+    "settings": [
+      {
+        "name": "token",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Token",
+        "description": null,
+        "hidden": false,
+        "censored": true,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "projectId",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Project Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "sectionId",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Section Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      }
+    ],
+    "input": [
+      {
+        "name": "id",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "parentId",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Parent Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "content",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Content",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "description",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Description",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "labels",
+        "type": "Collection",
+        "defaultValue": null,
+        "displayName": "Labels",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Collection",
+          "elementDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          }
+        }
+      },
+      {
+        "name": "priority",
+        "type": "Int?",
+        "defaultValue": null,
+        "displayName": "Priority",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "dueDate",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Due Date",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "dueDateTime",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Due Date Time",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      }
+    ],
+    "output": null
+  }
+}

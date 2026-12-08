@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "ical",
-    "position": "END",
+    "stereotype": "END",
     "settings": [
       {
         "name": "secret",
@@ -117,7 +117,6 @@
         }
       }
     ],
-    "receiveEmptyInput": false,
     "output": null
   }
 }

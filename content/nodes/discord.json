@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "discord",
-    "position": "END",
+    "stereotype": "END",
     "settings": [
       {
         "name": "credentials",
@@ -108,7 +108,7 @@
           "type": "Collection",
           "elementDetails": {
             "type": "Object",
-            "className": "me.snoty.integration.discord.DiscordWebhook.Embed",
+            "className": "me.snoty.node.discord.DiscordWebhook.Embed",
             "schema": [
               {
                 "name": "title",
@@ -177,7 +177,7 @@
                   "type": "Collection",
                   "elementDetails": {
                     "type": "Object",
-                    "className": "me.snoty.integration.discord.DiscordWebhook.Field",
+                    "className": "me.snoty.node.discord.DiscordWebhook.Field",
                     "schema": [
                       {
                         "name": "name",
@@ -228,7 +228,6 @@
         }
       }
     ],
-    "receiveEmptyInput": false,
     "output": null
   }
 }

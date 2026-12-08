@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "emitjson",
-    "position": "START",
+    "stereotype": "START",
     "settings": [
       {
         "name": "data",
@@ -29,7 +29,6 @@
       }
     ],
     "input": null,
-    "receiveEmptyInput": false,
     "output": []
   }
 }

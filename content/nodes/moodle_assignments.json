@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "moodle_assignments",
-    "position": "START",
+    "stereotype": "START",
     "settings": [
       {
         "name": "credentials",
@@ -101,7 +101,6 @@
       }
     ],
     "input": null,
-    "receiveEmptyInput": false,
     "output": [
       {
         "name": "id",
@@ -207,7 +206,7 @@
         "censored": false,
         "details": {
           "type": "Object",
-          "className": "me.snoty.integration.moodle.model.raw.MoodleCourse",
+          "className": "me.snoty.node.moodle.model.raw.MoodleCourse",
           "schema": [
             {
               "name": "id",

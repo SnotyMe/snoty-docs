@@ -1,0 +1,30 @@
+{
+  "type": "recurring_schedule_trigger",
+  "metadata": {
+    "displayName": "Recurring Schedule Trigger",
+    "icon": {
+      "name": "lucide-clock",
+      "color": null
+    },
+    "type": "recurring_schedule_trigger",
+    "stereotype": "TRIGGER",
+    "settings": [
+      {
+        "name": "interval",
+        "type": "Duration",
+        "defaultValue": "PT15M",
+        "displayName": "Interval",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Duration",
+          "min": "PT5M",
+          "max": "P30D"
+        }
+      }
+    ],
+    "input": null,
+    "output": []
+  }
+}

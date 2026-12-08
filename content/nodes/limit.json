@@ -4,7 +4,7 @@
     "displayName": "Limit",
     "icon": null,
     "type": "limit",
-    "position": "MIDDLE",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "count",
@@ -18,7 +18,6 @@
       }
     ],
     "input": [],
-    "receiveEmptyInput": false,
     "output": []
   }
 }

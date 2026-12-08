@@ -4,7 +4,7 @@
     "displayName": "Unchanged Filter",
     "icon": null,
     "type": "unchangedfilter",
-    "position": "MIDDLE",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "excludeFields",
@@ -26,7 +26,6 @@
       }
     ],
     "input": [],
-    "receiveEmptyInput": false,
     "output": []
   }
 }

@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "filter",
-    "position": "MIDDLE",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "expression",
@@ -26,7 +26,6 @@
       }
     ],
     "input": [],
-    "receiveEmptyInput": false,
     "output": []
   }
 }

@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "mapper",
-    "position": "MIDDLE",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "engine",
@@ -95,7 +95,6 @@
       }
     ],
     "input": [],
-    "receiveEmptyInput": false,
     "output": []
   }
 }

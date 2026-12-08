@@ -7,7 +7,7 @@
       "color": null
     },
     "type": "parsejson",
-    "position": "MIDDLE",
+    "stereotype": "MIDDLE",
     "settings": [
       {
         "name": "fields",
@@ -29,7 +29,6 @@
       }
     ],
     "input": [],
-    "receiveEmptyInput": false,
     "output": []
   }
 }
