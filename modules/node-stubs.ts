@@ -9,17 +9,15 @@ export default defineNuxtModule({
     setup(_, nuxt) {
         const content = join(nuxt.options.rootDir, "content")
 
-        for (const locale of readdirSync(content)) {
-            const docs = join(content, locale, "2.nodes/2.builtin")
-            if (!existsSync(docs)) continue
+        const docs = join(content, "en", "2.nodes/2.builtin")
 
-            for (const file of readdirSync(join(content, "nodes"))) {
-                const { type, metadata } = JSON.parse(readFileSync(join(content, "nodes", file), "utf8"))
-                const stub = join(docs, `${type}.md`)
+        for (const file of readdirSync(join(content, "nodes"))) {
+            const { type, metadata } = JSON.parse(readFileSync(join(content, "nodes", file), "utf8"))
+            const stub = join(docs, `${type}.md`)
 
-                if (readdirSync(docs).some(it => new RegExp(`^\\d+\\.${type}\\.md$`).test(it))) continue
+            if (readdirSync(docs).some(it => new RegExp(`^\\d+\\.${type}\\.md$`).test(it))) continue
 
-                writeFileSync(stub, `---
+            writeFileSync(stub, `---
 title: ${JSON.stringify(metadata.displayName)}
 stub: true
 navigation: false
@@ -28,7 +26,6 @@ navigation: false
 ::node-schema
 ::
 `)
-            }
         }
     },
 })
