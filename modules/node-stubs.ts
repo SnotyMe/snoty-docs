@@ -23,8 +23,7 @@ stub: true
 navigation: false
 ---
 
-::node-schema
-::
+:node-schema
 `)
         }
     },

@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url"
 import { locales } from "./shared/i18n"
 
 const isEmbedBuild = process.env.DOCS_EMBED == 'true'
@@ -62,6 +63,11 @@ export default defineNuxtConfig({
     site: {
         url: "https://docs.snoty.me",
         marketingUrl: "https://snoty.me",
+    },
+
+    nitro: {
+        // raw node metadata, linked in the markdown for LLMs (see `server/plugins/llm-node-metadata-link.ts`)
+        publicAssets: [{ baseURL: "/raw/nodes", dir: fileURLToPath(new URL("./content/nodes", import.meta.url)) }],
     },
 
     routeRules: {
