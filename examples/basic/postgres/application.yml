@@ -1,0 +1,7 @@
+publicHost: <frontend-url>
+
+database:
+  adapter: sql
+  type: Postgres
+  sql:
+    jdbcUrl: jdbc:postgresql://postgres:5432/snoty

@@ -1,0 +1,10 @@
+services:
+  snoty:
+    image: ghcr.io/snotyme/snoty:v0.11.0
+    user: ${UID:-1000}:${GID:-1000}
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./application.yml:/app/application.yml
+    ports:
+      - "8080:8080"

@@ -1,0 +1,43 @@
+publicHost: <frontend-url>
+
+database:
+  adapter: sql
+  type: Postgres
+  sql:
+    jdbcUrl: jdbc:postgresql://snoty-postgres:5432/snoty
+
+authentication:
+  adapter: local # switch between `local` and `oidc` here
+
+  # When `authentication.adapter=local`:
+  providers:
+    discord:
+      selfRegistration: false
+    authentik:
+      type: oauth2
+      displayName: Authentik
+      icon: simple-icons-authentik
+      clientId: snoty-client
+      authorizeUrl: <authentik-url>/application/o/authorize/
+      tokenUrl: <authentik-url>/application/o/token/
+      userInfoUrl: <authentik-url>/application/o/userinfo/
+      linkMode: ALWAYS
+      claims:
+        subject: sub
+        email: email
+        emailVerified: email_verified
+        name: name
+      scopes:
+        - openid
+        - offline_access
+        - profile
+        - email
+
+  # When `authentication.adapter=oidc`:
+  oidc:
+    issuerUrl: <authentik-url>
+    authUrl: <authentik-url>/application/o/authorize/
+    tokenUrl: <authentik-url>/application/o/token/
+    userInfoUrl: <authentik-url>/application/o/userinfo/
+    certUrl: <authentik-url>/application/o/snoty-app/jwks/
+    clientId: snoty-client

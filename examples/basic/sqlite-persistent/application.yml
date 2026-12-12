@@ -1,0 +1,6 @@
+publicHost: <frontend-url>
+
+database:
+  location:
+    type: File
+    path: /app/data/snoty.db

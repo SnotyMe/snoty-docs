@@ -15,6 +15,9 @@ export default defineAppConfig({
             fieldGroup: {
                 base: '*:not-last:pb-0', // removes unexplainable padding
             },
+            codeIcon: {
+                "docker-compose.yml": "i-simple-icons-docker",
+            },
         },
     },
     header: {
