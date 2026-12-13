@@ -14,7 +14,7 @@ services:
       - "8080:8080"
 
   snoty-postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     user: ${UID:-1000}:${GID:-1000}
     restart: unless-stopped
     environment:
@@ -30,7 +30,7 @@ services:
   # based on the official upstream example
   # check https://docs.goauthentik.io/install-config/install/docker-compose/ for the up-to-date guide
   authentik-postgres:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     user: ${UID:-1000}:${GID:-1000}
     restart: unless-stopped
     volumes:
