@@ -1,0 +1,195 @@
+{
+  "type": "ntfy",
+  "metadata": {
+    "displayName": "Ntfy",
+    "icon": {
+      "name": "selfhst-ntfy",
+      "color": null
+    },
+    "type": "ntfy",
+    "stereotype": "END",
+    "settings": [
+      {
+        "name": "defaultTopic",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Default Topic",
+        "description": "The topic to use if none is provided in the Node input",
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "server",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Server",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      }
+    ],
+    "input": [
+      {
+        "name": "topic",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Topic",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "message",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Message",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "title",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Title",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "tags",
+        "type": "Collection",
+        "defaultValue": null,
+        "displayName": "Tags",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Collection",
+          "elementDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          }
+        }
+      },
+      {
+        "name": "priority",
+        "type": "Int?",
+        "defaultValue": null,
+        "displayName": "Priority",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "click",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Click",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "attach",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Attach",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "icon",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Icon",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "filename",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Filename",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "sequenceId",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Sequence Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      }
+    ],
+    "output": null
+  }
+}
