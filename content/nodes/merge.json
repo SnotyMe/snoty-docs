@@ -1,0 +1,41 @@
+{
+  "type": "merge",
+  "metadata": {
+    "displayName": "Merge",
+    "icon": {
+      "name": "lucide-merge",
+      "color": null
+    },
+    "type": "merge",
+    "stereotype": "MIDDLE",
+    "settings": [
+      {
+        "name": "key",
+        "type": "Plaintext",
+        "defaultValue": "elements",
+        "displayName": "Key",
+        "description": "The key under which to save the input data.",
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "batchSize",
+        "type": "Int?",
+        "defaultValue": null,
+        "displayName": "Batch Size",
+        "description": "Number of entries per output",
+        "hidden": false,
+        "censored": false,
+        "details": null
+      }
+    ],
+    "input": [],
+    "output": []
+  }
+}

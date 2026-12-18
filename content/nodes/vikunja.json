@@ -1,0 +1,401 @@
+{
+  "type": "vikunja",
+  "metadata": {
+    "displayName": "Vikunja",
+    "icon": {
+      "name": "selfhst-vikunja",
+      "color": null
+    },
+    "type": "vikunja",
+    "stereotype": "END",
+    "settings": [
+      {
+        "name": "credentials",
+        "type": "Credential",
+        "defaultValue": null,
+        "displayName": "Credentials",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Credential",
+          "credentialType": "Vikunja",
+          "schema": [
+            {
+              "name": "baseUrl",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Base Url",
+              "description": "The URL you use to log in",
+              "hidden": false,
+              "censored": false,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            },
+            {
+              "name": "apiToken",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Api Token",
+              "description": "The Vikunja API token. Create through User Settings -> API Tokens",
+              "hidden": false,
+              "censored": true,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "format",
+        "type": "Enum",
+        "defaultValue": "MARKDOWN",
+        "displayName": "Format",
+        "description": null,
+        "hidden": true,
+        "censored": false,
+        "details": {
+          "type": "Enum",
+          "values": [
+            {
+              "value": "HTML",
+              "displayName": "Html"
+            },
+            {
+              "value": "MARKDOWN",
+              "displayName": "Markdown"
+            }
+          ]
+        }
+      }
+    ],
+    "input": [
+      {
+        "name": "id",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "projectId",
+        "type": "Long",
+        "defaultValue": null,
+        "displayName": "Project Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "title",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Title",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "description",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Description",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "done",
+        "type": "Boolean",
+        "defaultValue": null,
+        "displayName": "Done",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "dueDate",
+        "type": "Instant?",
+        "defaultValue": null,
+        "displayName": "Due Date",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "endDate",
+        "type": "Instant?",
+        "defaultValue": null,
+        "displayName": "End Date",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "hexColor",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Hex Color",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "isFavorite",
+        "type": "Boolean",
+        "defaultValue": null,
+        "displayName": "Is Favorite",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "labels",
+        "type": "Collection",
+        "defaultValue": null,
+        "displayName": "Labels",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Collection",
+          "elementDetails": {
+            "type": "Object",
+            "className": "me.snoty.node.vikunja.model.VikunjaLabelInput",
+            "schema": [
+              {
+                "name": "id",
+                "type": "Long",
+                "defaultValue": null,
+                "displayName": "Id",
+                "description": null,
+                "hidden": false,
+                "censored": false,
+                "details": null
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "output": [
+      {
+        "name": "id",
+        "type": "Long",
+        "defaultValue": null,
+        "displayName": "Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "projectId",
+        "type": "Long",
+        "defaultValue": null,
+        "displayName": "Project Id",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "title",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Title",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "description",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Description",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "done",
+        "type": "Boolean",
+        "defaultValue": null,
+        "displayName": "Done",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "dueDate",
+        "type": "Instant?",
+        "defaultValue": null,
+        "displayName": "Due Date",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "endDate",
+        "type": "Instant?",
+        "defaultValue": null,
+        "displayName": "End Date",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "hexColor",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Hex Color",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "isFavorite",
+        "type": "Boolean",
+        "defaultValue": null,
+        "displayName": "Is Favorite",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "labels",
+        "type": "Collection",
+        "defaultValue": null,
+        "displayName": "Labels",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Collection",
+          "elementDetails": {
+            "type": "Object",
+            "className": "me.snoty.node.vikunja.model.VikunjaLabelOutput",
+            "schema": [
+              {
+                "name": "id",
+                "type": "Long",
+                "defaultValue": null,
+                "displayName": "Id",
+                "description": null,
+                "hidden": false,
+                "censored": false,
+                "details": null
+              },
+              {
+                "name": "title",
+                "type": "Plaintext",
+                "defaultValue": null,
+                "displayName": "Title",
+                "description": null,
+                "hidden": false,
+                "censored": false,
+                "details": {
+                  "type": "Plaintext",
+                  "lines": 1,
+                  "defaultValue": "",
+                  "language": null
+                }
+              },
+              {
+                "name": "description",
+                "type": "Plaintext",
+                "defaultValue": null,
+                "displayName": "Description",
+                "description": null,
+                "hidden": false,
+                "censored": false,
+                "details": {
+                  "type": "Plaintext",
+                  "lines": 1,
+                  "defaultValue": "",
+                  "language": null
+                }
+              },
+              {
+                "name": "hexColor",
+                "type": "Plaintext",
+                "defaultValue": null,
+                "displayName": "Hex Color",
+                "description": null,
+                "hidden": false,
+                "censored": false,
+                "details": {
+                  "type": "Plaintext",
+                  "lines": 1,
+                  "defaultValue": "",
+                  "language": null
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

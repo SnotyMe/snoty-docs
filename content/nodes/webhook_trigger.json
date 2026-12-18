@@ -59,7 +59,7 @@
         "censored": false,
         "details": {
           "type": "Object",
-          "className": "me.snoty.backend.schema.EmptySchema",
+          "className": "me.snoty.extension.schema.EmptySchema",
           "schema": []
         }
       }

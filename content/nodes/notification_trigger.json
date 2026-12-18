@@ -34,12 +34,12 @@
     "output": [
       {
         "name": "id",
+        "type": "Plaintext",
         "defaultValue": null,
         "displayName": "Id",
         "description": null,
         "hidden": false,
         "censored": false,
-        "type": "Plaintext",
         "details": {
           "type": "Plaintext",
           "lines": 1,

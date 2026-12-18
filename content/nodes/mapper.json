@@ -3,7 +3,7 @@
   "metadata": {
     "displayName": "Mapper",
     "icon": {
-      "name": "lucide-shuffle",
+      "name": "lucide-table-dictionary",
       "color": null
     },
     "type": "mapper",

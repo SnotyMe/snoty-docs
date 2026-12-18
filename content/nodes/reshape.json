@@ -1,0 +1,162 @@
+{
+  "type": "reshape",
+  "metadata": {
+    "displayName": "Reshape",
+    "icon": {
+      "name": "lucide-shuffle",
+      "color": null
+    },
+    "type": "reshape",
+    "stereotype": "MIDDLE",
+    "settings": [
+      {
+        "name": "fields",
+        "type": "Object",
+        "defaultValue": null,
+        "displayName": "Fields",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Object",
+          "className": "me.snoty.node.reshape.ReshapeField.Object",
+          "schema": [
+            {
+              "name": "fields",
+              "type": "Collection",
+              "defaultValue": null,
+              "displayName": "Fields",
+              "description": null,
+              "hidden": false,
+              "censored": false,
+              "details": {
+                "type": "Collection",
+                "elementDetails": {
+                  "type": "Object",
+                  "className": "me.snoty.node.reshape.FieldEntry.Object",
+                  "schema": [
+                    {
+                      "name": "id",
+                      "type": "Uuid",
+                      "defaultValue": null,
+                      "displayName": "Id",
+                      "description": null,
+                      "hidden": false,
+                      "censored": false,
+                      "details": null
+                    },
+                    {
+                      "name": "name",
+                      "type": "Plaintext",
+                      "defaultValue": null,
+                      "displayName": "Name",
+                      "description": null,
+                      "hidden": false,
+                      "censored": false,
+                      "details": {
+                        "type": "Plaintext",
+                        "lines": 1,
+                        "defaultValue": "",
+                        "language": null
+                      }
+                    },
+                    {
+                      "name": "field",
+                      "type": "Object",
+                      "defaultValue": null,
+                      "displayName": "Field",
+                      "description": null,
+                      "hidden": false,
+                      "censored": false,
+                      "details": {
+                        "type": "Object",
+                        "className": "me.snoty.node.reshape.ReshapeField",
+                        "schema": []
+                      }
+                    },
+                    {
+                      "name": "type",
+                      "type": "Enum",
+                      "defaultValue": "ObjectEntry",
+                      "displayName": "Type",
+                      "description": "The discriminator type of the object",
+                      "hidden": true,
+                      "censored": false,
+                      "details": {
+                        "type": "Enum",
+                        "values": [
+                          {
+                            "value": "ObjectEntry",
+                            "displayName": "ObjectEntry"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "name": "type",
+              "type": "Enum",
+              "defaultValue": "Object",
+              "displayName": "Type",
+              "description": "The discriminator type of the object",
+              "hidden": true,
+              "censored": false,
+              "details": {
+                "type": "Enum",
+                "values": [
+                  {
+                    "value": "Object",
+                    "displayName": "Object"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "trim",
+        "type": "Boolean",
+        "defaultValue": "true",
+        "displayName": "Trim",
+        "description": "If true, every line of the output will be trimmed to remove surrounding non-visible characters. Useful for Liquid templates with indents.",
+        "hidden": true,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "preserveId",
+        "type": "Boolean",
+        "defaultValue": "true",
+        "displayName": "Preserve Id",
+        "description": "If true, the `id` field will be preserved in the output object",
+        "hidden": true,
+        "censored": false,
+        "details": null
+      },
+      {
+        "name": "preserveFields",
+        "type": "Collection",
+        "defaultValue": null,
+        "displayName": "Preserve Fields",
+        "description": null,
+        "hidden": true,
+        "censored": false,
+        "details": {
+          "type": "Collection",
+          "elementDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          }
+        }
+      }
+    ],
+    "input": [],
+    "output": []
+  }
+}
