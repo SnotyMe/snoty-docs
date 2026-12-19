@@ -62,16 +62,173 @@
                     },
                     {
                       "name": "field",
-                      "type": "Object",
+                      "type": "SealedObject",
                       "defaultValue": null,
                       "displayName": "Field",
                       "description": null,
                       "hidden": false,
                       "censored": false,
                       "details": {
-                        "type": "Object",
+                        "type": "SealedObject",
                         "className": "me.snoty.node.reshape.ReshapeField",
-                        "schema": []
+                        "schemas": [
+                          {
+                            "serialName": "Array",
+                            "displayName": "Array",
+                            "schema": [
+                              {
+                                "name": "fields",
+                                "type": "Collection",
+                                "defaultValue": null,
+                                "displayName": "Fields",
+                                "description": null,
+                                "hidden": false,
+                                "censored": false,
+                                "details": {
+                                  "type": "Collection",
+                                  "elementDetails": {
+                                    "type": "Object",
+                                    "className": "me.snoty.node.reshape.FieldEntry.Array",
+                                    "schema": [
+                                      {
+                                        "name": "id",
+                                        "type": "Uuid",
+                                        "defaultValue": null,
+                                        "displayName": "Id",
+                                        "description": null,
+                                        "hidden": false,
+                                        "censored": false,
+                                        "details": null
+                                      },
+                                      {
+                                        "name": "field",
+                                        "type": "ReshapeField",
+                                        "defaultValue": null,
+                                        "displayName": "Field",
+                                        "description": null,
+                                        "hidden": false,
+                                        "censored": false,
+                                        "details": null
+                                      },
+                                      {
+                                        "name": "type",
+                                        "type": "Enum",
+                                        "defaultValue": "ArrayEntry",
+                                        "displayName": "Type",
+                                        "description": "The discriminator type of the object",
+                                        "hidden": true,
+                                        "censored": false,
+                                        "details": {
+                                          "type": "Enum",
+                                          "values": [
+                                            {
+                                              "value": "ArrayEntry",
+                                              "displayName": "ArrayEntry"
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              },
+                              {
+                                "name": "type",
+                                "type": "Enum",
+                                "defaultValue": "Array",
+                                "displayName": "Type",
+                                "description": "The discriminator type of the object",
+                                "hidden": true,
+                                "censored": false,
+                                "details": {
+                                  "type": "Enum",
+                                  "values": [
+                                    {
+                                      "value": "Array",
+                                      "displayName": "Array"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "serialName": "Object",
+                            "displayName": "Object",
+                            "schema": [
+                              {
+                                "name": "fields",
+                                "type": "Collection",
+                                "defaultValue": null,
+                                "displayName": "Fields",
+                                "description": null,
+                                "hidden": false,
+                                "censored": false,
+                                "details": {
+                                  "type": "Collection",
+                                  "elementDetails": null
+                                }
+                              },
+                              {
+                                "name": "type",
+                                "type": "Enum",
+                                "defaultValue": "Object",
+                                "displayName": "Type",
+                                "description": "The discriminator type of the object",
+                                "hidden": true,
+                                "censored": false,
+                                "details": {
+                                  "type": "Enum",
+                                  "values": [
+                                    {
+                                      "value": "Object",
+                                      "displayName": "Object"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "serialName": "Value",
+                            "displayName": "Value",
+                            "schema": [
+                              {
+                                "name": "template",
+                                "type": "Plaintext",
+                                "defaultValue": null,
+                                "displayName": "Template",
+                                "description": null,
+                                "hidden": false,
+                                "censored": false,
+                                "details": {
+                                  "type": "Plaintext",
+                                  "lines": 1,
+                                  "defaultValue": "",
+                                  "language": null
+                                }
+                              },
+                              {
+                                "name": "type",
+                                "type": "Enum",
+                                "defaultValue": "Value",
+                                "displayName": "Type",
+                                "description": "The discriminator type of the object",
+                                "hidden": true,
+                                "censored": false,
+                                "details": {
+                                  "type": "Enum",
+                                  "values": [
+                                    {
+                                      "value": "Value",
+                                      "displayName": "Value"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
                       }
                     },
                     {
