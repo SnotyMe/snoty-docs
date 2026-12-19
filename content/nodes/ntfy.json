@@ -175,7 +175,7 @@
         }
       },
       {
-        "name": "sequenceId",
+        "name": "sequence_id",
         "type": "Plaintext",
         "defaultValue": null,
         "displayName": "Sequence Id",
