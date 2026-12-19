@@ -1,0 +1,192 @@
+{
+  "type": "sort",
+  "metadata": {
+    "displayName": "Sort",
+    "icon": {
+      "name": "lucide-arrow-down-wide-narrow",
+      "color": null
+    },
+    "type": "sort",
+    "stereotype": "MIDDLE",
+    "settings": [
+      {
+        "name": "sort",
+        "type": "SealedObject",
+        "defaultValue": null,
+        "displayName": "Sort",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "SealedObject",
+          "className": "me.snoty.node.sort.Sort",
+          "schemas": [
+            {
+              "serialName": "By",
+              "displayName": "By",
+              "schema": [
+                {
+                  "name": "lookup",
+                  "type": "Plaintext",
+                  "defaultValue": null,
+                  "displayName": "Lookup",
+                  "description": null,
+                  "hidden": false,
+                  "censored": false,
+                  "details": {
+                    "type": "Plaintext",
+                    "lines": 1,
+                    "defaultValue": "",
+                    "language": "liquid"
+                  }
+                },
+                {
+                  "name": "order",
+                  "type": "Enum",
+                  "defaultValue": "ASC",
+                  "displayName": "Order",
+                  "description": null,
+                  "hidden": false,
+                  "censored": false,
+                  "details": {
+                    "type": "Enum",
+                    "values": [
+                      {
+                        "value": "ASC",
+                        "displayName": "Ascending"
+                      },
+                      {
+                        "value": "DESC",
+                        "displayName": "Descending"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "type",
+                  "type": "Enum",
+                  "defaultValue": "By",
+                  "displayName": "Type",
+                  "description": "The discriminator type of the object",
+                  "hidden": true,
+                  "censored": false,
+                  "details": {
+                    "type": "Enum",
+                    "values": [
+                      {
+                        "value": "By",
+                        "displayName": "By"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "serialName": "Comparator",
+              "displayName": "Comparator",
+              "schema": [
+                {
+                  "name": "expression",
+                  "type": "Plaintext",
+                  "defaultValue": null,
+                  "displayName": "Expression",
+                  "description": "A numeric value returning the distance between a and b",
+                  "hidden": false,
+                  "censored": false,
+                  "details": {
+                    "type": "Plaintext",
+                    "lines": 1,
+                    "defaultValue": "",
+                    "language": "liquid"
+                  }
+                },
+                {
+                  "name": "type",
+                  "type": "Enum",
+                  "defaultValue": "Comparator",
+                  "displayName": "Type",
+                  "description": "The discriminator type of the object",
+                  "hidden": true,
+                  "censored": false,
+                  "details": {
+                    "type": "Enum",
+                    "values": [
+                      {
+                        "value": "Comparator",
+                        "displayName": "Comparator"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "serialName": "Field",
+              "displayName": "Field",
+              "schema": [
+                {
+                  "name": "field",
+                  "type": "Plaintext",
+                  "defaultValue": null,
+                  "displayName": "Field",
+                  "description": null,
+                  "hidden": false,
+                  "censored": false,
+                  "details": {
+                    "type": "Plaintext",
+                    "lines": 1,
+                    "defaultValue": "",
+                    "language": null
+                  }
+                },
+                {
+                  "name": "order",
+                  "type": "Enum",
+                  "defaultValue": "ASC",
+                  "displayName": "Order",
+                  "description": null,
+                  "hidden": false,
+                  "censored": false,
+                  "details": {
+                    "type": "Enum",
+                    "values": [
+                      {
+                        "value": "ASC",
+                        "displayName": "Ascending"
+                      },
+                      {
+                        "value": "DESC",
+                        "displayName": "Descending"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "type",
+                  "type": "Enum",
+                  "defaultValue": "Field",
+                  "displayName": "Type",
+                  "description": "The discriminator type of the object",
+                  "hidden": true,
+                  "censored": false,
+                  "details": {
+                    "type": "Enum",
+                    "values": [
+                      {
+                        "value": "Field",
+                        "displayName": "Field"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "input": [],
+    "output": []
+  }
+}
