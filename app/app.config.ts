@@ -12,8 +12,10 @@ export default defineAppConfig({
             }
         },
         prose: {
-            fieldGroup: {
-                base: '*:not-last:pb-0', // removes unexplainable padding
+            field: {
+                slots: {
+                    description: 'empty:mt-0 mt-2',
+                }
             },
             codeIcon: {
                 "docker-compose.yml": "i-simple-icons-docker",
