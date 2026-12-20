@@ -1,0 +1,214 @@
+{
+  "type": "apprise",
+  "metadata": {
+    "displayName": "Apprise",
+    "icon": {
+      "name": "selfhst-apprise",
+      "color": null
+    },
+    "type": "apprise",
+    "stereotype": "END",
+    "settings": [
+      {
+        "name": "credentials",
+        "type": "Credential",
+        "defaultValue": null,
+        "displayName": "Credentials",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Credential",
+          "credentialType": "Apprise",
+          "schema": [
+            {
+              "name": "urls",
+              "type": "Collection",
+              "defaultValue": null,
+              "displayName": "Apprise URLs",
+              "description": "Apprise URLs (tgram://…, signal://…)",
+              "hidden": false,
+              "censored": true,
+              "details": {
+                "type": "Collection",
+                "elementDetails": {
+                  "type": "Plaintext",
+                  "lines": 1,
+                  "defaultValue": "",
+                  "language": null
+                }
+              }
+            },
+            {
+              "name": "serverUrl",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Server URL",
+              "description": "Base URL of the apprise-api instance, e.g. http://apprise:8000",
+              "hidden": true,
+              "censored": false,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            },
+            {
+              "name": "configKey",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Config Key",
+              "description": "Key of the config stored on the Apprise server (stateful mode only)",
+              "hidden": true,
+              "censored": false,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            },
+            {
+              "name": "token",
+              "type": "Plaintext",
+              "defaultValue": null,
+              "displayName": "Token",
+              "description": "Optional bearer token, if the server sits behind an authenticating proxy",
+              "hidden": true,
+              "censored": true,
+              "details": {
+                "type": "Plaintext",
+                "lines": 1,
+                "defaultValue": "",
+                "language": null
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "input": [
+      {
+        "name": "urls",
+        "type": "Collection",
+        "defaultValue": null,
+        "displayName": "Urls",
+        "description": "Additional URLs to send the notification to",
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Collection",
+          "elementDetails": {
+            "type": "Plaintext",
+            "lines": 1,
+            "defaultValue": "",
+            "language": null
+          }
+        }
+      },
+      {
+        "name": "tag",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Tag",
+        "description": "(stateful only) limit to stored URLs that carry this tag",
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "title",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Title",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "body",
+        "type": "Plaintext",
+        "defaultValue": null,
+        "displayName": "Body",
+        "description": null,
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Plaintext",
+          "lines": 1,
+          "defaultValue": "",
+          "language": null
+        }
+      },
+      {
+        "name": "type",
+        "type": "Enum",
+        "defaultValue": null,
+        "displayName": "Type",
+        "description": "Type of notification, sometimes shown as an icon or color",
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Enum",
+          "values": [
+            {
+              "value": "info",
+              "displayName": "Info"
+            },
+            {
+              "value": "success",
+              "displayName": "Success"
+            },
+            {
+              "value": "warning",
+              "displayName": "Warning"
+            },
+            {
+              "value": "failure",
+              "displayName": "Failure"
+            }
+          ]
+        }
+      },
+      {
+        "name": "format",
+        "type": "Enum",
+        "defaultValue": null,
+        "displayName": "Format",
+        "description": "The Markup language the Body is in",
+        "hidden": false,
+        "censored": false,
+        "details": {
+          "type": "Enum",
+          "values": [
+            {
+              "value": "text",
+              "displayName": "Text"
+            },
+            {
+              "value": "markdown",
+              "displayName": "Markdown"
+            },
+            {
+              "value": "html",
+              "displayName": "Html"
+            }
+          ]
+        }
+      }
+    ],
+    "output": null
+  }
+}
