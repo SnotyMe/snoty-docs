@@ -1,6 +1,6 @@
 services:
   snoty:
-    image: ghcr.io/snotyme/snoty:v0.11.0
+    image: ghcr.io/snotyme/snoty:v1.0.0
     links:
       - postgres
     env_file: .env
