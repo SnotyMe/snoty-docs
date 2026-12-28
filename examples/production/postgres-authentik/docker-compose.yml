@@ -1,6 +1,6 @@
 services:
   snoty:
-    image: ghcr.io/snotyme/snoty:v0.11.0
+    image: ghcr.io/snotyme/snoty:v0.12.0
     restart: unless-stopped
     links:
       - snoty-postgres
